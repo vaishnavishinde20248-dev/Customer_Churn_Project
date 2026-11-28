@@ -1,0 +1,17 @@
+ model_results.txt
+Random Forest Customer Churn Prediction
+Accuracy: 0.7500 (75.00%)
+
+Confusion Matrix [rows=true cols=predicted], labels=['No','Yes']:
+[[131  12]
+ [ 38  19]]
+
+Classification Report:
+              precision    recall  f1-scorr   support
+
+          No       0.78      0.92      0.84       143
+         Yes       0.61      0.33      0.43        57
+
+    accuracy                           0.75       200
+   macro avg       0.69      0.62      0.64       200
+weighted avg       0.73      0.75      0.72       200
